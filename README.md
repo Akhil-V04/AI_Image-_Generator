@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">⚡ Anti Gravity</h1>
+  <h1 align="center"></h1>
   <p align="center"><strong>AI Image Studio — Generate, Enhance, Transform</strong></p>
   <p align="center">
     A production-grade, fully local AI image generation and editing application.<br/>
@@ -264,6 +264,3 @@ This project is for personal use. AI models have their own licenses — check ea
 
 ---
 
-<p align="center">
-  Built with ⚡ by <strong>Anti Gravity</strong>
-</p>
