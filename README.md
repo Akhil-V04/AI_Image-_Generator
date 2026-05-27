@@ -7,6 +7,12 @@
   </p>
 </p>
 
+![Anti Gravity UI Preview](./screenshots/preview1.png)
+
+![Gallery View](./screenshots/preview2.png)
+
+![Model Manager](./screenshots/preview3.png)
+
 ---
 
 ## ✨ Features
@@ -68,10 +74,19 @@
 
 ## 🚀 Quick Start
 
-### Option 1: One-Click Setup (Recommended)
+### Step 1: Clone the Repository
+**Important Note on AI Models:** The model weight files (`.safetensors`, `.bin`, etc.) are **intentionally NOT included** in this GitHub repository. This is to save storage space and bandwidth, as AI models can be many gigabytes in size. 
+Instead, the application features a built-in **Model Manager** that will automatically download the required models directly from HuggingFace into the `backend/ai_models/` directory the first time you try to use them in the UI.
+
+To get the code, open your terminal and run:
 ```bash
-# Clone or download the project
-cd Ai_image_generator
+git clone https://github.com/Akhil-V04/AI_Image-_Generator.git
+cd AI_Image-_Generator
+```
+
+### Step 2: One-Click Setup (Recommended)
+```bash
+# Run the installer (you should already be in the downloaded folder)
 
 # Run the installer
 setup.bat
